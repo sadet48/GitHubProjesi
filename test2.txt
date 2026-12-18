@@ -1,1 +1,1 @@
-tset2 dosya olusturuldu
+test2 dosya olusturuldu
